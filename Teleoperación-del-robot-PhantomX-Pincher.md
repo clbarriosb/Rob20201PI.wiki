@@ -7,6 +7,8 @@ Ejemplos de esto son las cirugías médicas y las operaciones militares. En un c
 Dados los ejemplos planteados anteriormente, se hace evidente la importancia de lograr varios aspectos que son fundamentales para la telerobótica: 1) Establecer un buen protocolo de comunicación entre las estaciones, 2) Asegurar una adecuada captura de información en la estación de trabajo del robot, y 3) Contar con una interfaz de usuario apropiada que mantenga al usuario informado y le permita interactuar fácilmente con el sistema.
 
 Los tres puntos señalados se pueden evidenciar en una aplicación conocida como Pick&Place. En general, esta consiste en cumplir con la tarea de llevar un elemento desde una posición A hasta una posición B. Con el objetivo de demostrar la importancia y utilidad de la telerobótica, este trabajo presenta la implementación de una aplicación Pick&Place. 
+***
+
 
 Este proyecto consiste en un escenario Pick&Place en el que se deben recoger elementos de una zona A y transportarlos hasta una zona B. Sin embargo, el espacio B tiene la particularidad de estar dividido en 3 secciones. Por lo tanto, los objetos a transportar tendrían una única zona de entrada y tres posibles zonas de salida.
 
