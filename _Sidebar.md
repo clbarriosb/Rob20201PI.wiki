@@ -1,5 +1,6 @@
-h1 **Teleoperación del robor PhantomX Pincher**
+# **Teleoperación del robor PhantomX Pincher**
 Proyecto realizado por: 
+
 Luis Antonio Zuluaga Ramírez.
 Álvaro Chaves Ladiño.
 Santiago Andrés García Benitez.
