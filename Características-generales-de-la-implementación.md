@@ -1,1 +1,3 @@
-La teleoperación se va a llevar a cabo por medio de una [red de ROS]( \href{http://wiki.ros.org/ROS/NetworkSetup}). Para ello se debe contar con dos computadores que dispongan del software [ROS](http://wiki.ros.org/ROS/Installation)
+La teleoperación se va a llevar a cabo por medio de una [red de ROS](http://wiki.ros.org/ROS/NetworkSetup). Para ello se debe contar con dos computadores que dispongan del software [ROS](http://wiki.ros.org/ROS/Installation). Adicionalmente, un computador debe tener Matlab con el toolbox de Peter Corke y el otro con Gazebo. 
+
+La red se creará entre ROS, definiendo uno como maestro y uno como esclavo, de esta manera el esclavo se puede suscribir a los tópicos y 
