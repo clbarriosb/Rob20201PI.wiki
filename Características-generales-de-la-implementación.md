@@ -1,0 +1,1 @@
+La teleoperación se va a llevar a cabo por medio de una [red de ROS]( \href{http://wiki.ros.org/ROS/NetworkSetup}). Para ello se debe contar con dos computadores que dispongan del software [ROS](http://wiki.ros.org/ROS/Installation)
