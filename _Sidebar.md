@@ -1,15 +1,12 @@
 # **Teleoperación del robor PhantomX Pincher**
 Proyecto realizado por: 
 
-Luis Antonio Zuluaga Ramírez.
-
-Álvaro Chaves Ladiño.
-
-Santiago Andrés García Benitez.
-
+Luis Antonio Zuluaga Ramírez.   
+Álvaro Chaves Ladiño.     
+Santiago Andrés García Benitez.    
 Carmen Lucía Barrios Benavides.
 
 Estudiantes de Ingeniería Mecatrónica.
 
-Robótica.
+Robótica.    
 Universidad Nacional de Colombia.
